@@ -175,3 +175,7 @@ Lexical retrieval can still miss some semantically related questions. A language
 ChatGPT was used to help inspect the supplied starter files, discuss retrieval and evaluation design, develop and refine implementation code, prepare additional tests, and draft documentation.
 
 The implementation was run locally, and the reported test result reflects the actual local test run. I reviewed the changes and will explain the design choices, testing process, and limitations in the submission video.
+
+##Demo Video Link
+
+https://drive.google.com/drive/folders/1gxflRyQR-_jtkLX2AK9eJqALbr6gYkou?usp=sharing
