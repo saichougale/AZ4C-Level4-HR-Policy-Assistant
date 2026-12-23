@@ -1,4 +1,4 @@
-# AZ4C Campus Assignment — Level 4 HR Policy Assistant
+HR Policy Assistant
 
 ## Project Overview
 
